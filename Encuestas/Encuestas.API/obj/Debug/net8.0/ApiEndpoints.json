@@ -1,0 +1,403 @@
+[
+  {
+    "ContainingType": "Encuestas.API.Controllers.AnalisisController",
+    "Method": "Analizar",
+    "RelativePath": "api/Analisis/encuesta/{encuestaId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "encuestaId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.AnalisisController",
+    "Method": "ExportarExcel",
+    "RelativePath": "api/Analisis/exportar/excel/{encuestaId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "encuestaId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.AnalisisController",
+    "Method": "ExportarPDF",
+    "RelativePath": "api/Analisis/exportar/pdf/{encuestaId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "encuestaId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.EncuestasController",
+    "Method": "Listar",
+    "RelativePath": "api/Encuestas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.EncuestasController",
+    "Method": "Crear",
+    "RelativePath": "api/Encuestas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Encuestas.API.Controllers.EncuestaCrearDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.EncuestasController",
+    "Method": "Obtener",
+    "RelativePath": "api/Encuestas/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.EncuestasController",
+    "Method": "Editar",
+    "RelativePath": "api/Encuestas/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "encuesta",
+        "Type": "Encuestas.Dominio.Entidades.Encuesta",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.EncuestasController",
+    "Method": "Eliminar",
+    "RelativePath": "api/Encuestas/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.EncuestasController",
+    "Method": "ObtenerDisponibles",
+    "RelativePath": "api/Encuestas/disponibles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.EncuestasController",
+    "Method": "EncuestasRespondidas",
+    "RelativePath": "api/Encuestas/respondidas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.OpcionesRespuestaController",
+    "Method": "Crear",
+    "RelativePath": "api/OpcionesRespuesta",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Encuestas.API.Controllers.OpcionesRespuestaController\u002BOpcionCrearDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.OpcionesRespuestaController",
+    "Method": "Editar",
+    "RelativePath": "api/OpcionesRespuesta/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Encuestas.API.Controllers.OpcionesRespuestaController\u002BOpcionCrearDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.OpcionesRespuestaController",
+    "Method": "Eliminar",
+    "RelativePath": "api/OpcionesRespuesta/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.OpcionesRespuestaController",
+    "Method": "ObtenerPorPregunta",
+    "RelativePath": "api/OpcionesRespuesta/pregunta/{preguntaId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "preguntaId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.PreguntasController",
+    "Method": "Crear",
+    "RelativePath": "api/Preguntas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Encuestas.API.Controllers.PreguntaCrearDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.PreguntasController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/Preguntas/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.PreguntasController",
+    "Method": "Editar",
+    "RelativePath": "api/Preguntas/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Encuestas.API.Controllers.PreguntaCrearDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.PreguntasController",
+    "Method": "Eliminar",
+    "RelativePath": "api/Preguntas/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.PreguntasController",
+    "Method": "ListarPorEncuesta",
+    "RelativePath": "api/Preguntas/encuesta/{encuestaId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "encuestaId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.RespuestasController",
+    "Method": "Responder",
+    "RelativePath": "api/Respuestas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Encuestas.API.Controllers.RespuestasController\u002BRespuestaCrearDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.RespuestasController",
+    "Method": "EstadoDeEncuesta",
+    "RelativePath": "api/Respuestas/completadas/{encuestaId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "encuestaId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.RespuestasController",
+    "Method": "MisRespuestas",
+    "RelativePath": "api/Respuestas/mis-respuestas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.RespuestasController",
+    "Method": "PorPregunta",
+    "RelativePath": "api/Respuestas/pregunta/{preguntaId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "preguntaId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.UsuariosController",
+    "Method": "Login",
+    "RelativePath": "api/Usuarios/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Encuestas.API.Controllers.UsuarioLoginDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.UsuariosController",
+    "Method": "RutaProtegida",
+    "RelativePath": "api/Usuarios/protegido",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Encuestas.API.Controllers.UsuariosController",
+    "Method": "Registrar",
+    "RelativePath": "api/Usuarios/registrar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Encuestas.API.Controllers.UsuarioRegistroDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
